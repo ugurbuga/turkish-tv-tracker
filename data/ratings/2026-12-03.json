@@ -1,0 +1,282 @@
+{
+    "date": "2026-12-03",
+    "source": "Ratings",
+    "audiences": {
+        "TOTAL": [
+            {
+                "rank": 1,
+                "name": "ESRA EROL'DA",
+                "channel": "ATV",
+                "start_time": "16:21:19",
+                "end_time": "18:55:32",
+                "rating": 5.84,
+                "share": 22.3
+            },
+            {
+                "rank": 2,
+                "name": "MUGE ANLI ILE TATLI SERT",
+                "channel": "ATV",
+                "start_time": "09:59:54",
+                "end_time": "12:59:42",
+                "rating": 5.77,
+                "share": 38.12
+            },
+            {
+                "rank": 3,
+                "name": "SEVDIGIM SENSIN",
+                "channel": "STAR TV",
+                "start_time": "21:00:22",
+                "end_time": "24:05:37",
+                "rating": 5.48,
+                "share": 15.34
+            },
+            {
+                "rank": 4,
+                "name": "GUNESIN DOGDUGU YER",
+                "channel": "ATV",
+                "start_time": "20:50:22",
+                "end_time": "24:17:54",
+                "rating": 5.0,
+                "share": 13.81
+            },
+            {
+                "rank": 5,
+                "name": "OZAN GUNDOGDU ILE NOW ANA HABER",
+                "channel": "NOW",
+                "start_time": "19:00:08",
+                "end_time": "20:01:10",
+                "rating": 4.57,
+                "share": 13.51
+            },
+            {
+                "rank": 6,
+                "name": "ATV ANA HABER",
+                "channel": "ATV",
+                "start_time": "18:59:50",
+                "end_time": "19:54:47",
+                "rating": 4.44,
+                "share": 13.19
+            },
+            {
+                "rank": 7,
+                "name": "HAYSIYET",
+                "channel": "KANAL D",
+                "start_time": "20:54:03",
+                "end_time": "24:07:03",
+                "rating": 3.72,
+                "share": 10.42
+            },
+            {
+                "rank": 8,
+                "name": "GUNESIN DOGDUGU YER (OZET)",
+                "channel": "ATV",
+                "start_time": "19:59:27",
+                "end_time": "20:50:22",
+                "rating": 3.54,
+                "share": 9.5
+            },
+            {
+                "rank": 9,
+                "name": "SEVDIGIM SENSIN (OZET)",
+                "channel": "STAR TV",
+                "start_time": "20:00:34",
+                "end_time": "21:00:22",
+                "rating": 3.48,
+                "share": 9.23
+            },
+            {
+                "rank": 10,
+                "name": "MASTERCHEF TURKIYE",
+                "channel": "TV8",
+                "start_time": "21:03:18",
+                "end_time": "24:30:39",
+                "rating": 3.15,
+                "share": 9.3
+            }
+        ],
+        "AB": [
+            {
+                "rank": 1,
+                "name": "OZAN GUNDOGDU ILE NOW ANA HABER",
+                "channel": "NOW",
+                "start_time": "19:00:08",
+                "end_time": "20:01:10",
+                "rating": 4.29,
+                "share": 15.47
+            },
+            {
+                "rank": 2,
+                "name": "MUGE ANLI ILE TATLI SERT",
+                "channel": "ATV",
+                "start_time": "09:59:54",
+                "end_time": "12:59:42",
+                "rating": 4.27,
+                "share": 36.56
+            },
+            {
+                "rank": 3,
+                "name": "MASTERCHEF TURKIYE",
+                "channel": "TV8",
+                "start_time": "21:03:18",
+                "end_time": "24:30:39",
+                "rating": 3.79,
+                "share": 12.94
+            },
+            {
+                "rank": 4,
+                "name": "GUNESIN DOGDUGU YER",
+                "channel": "ATV",
+                "start_time": "20:50:22",
+                "end_time": "24:17:54",
+                "rating": 3.67,
+                "share": 11.73
+            },
+            {
+                "rank": 5,
+                "name": "ESRA EROL'DA",
+                "channel": "ATV",
+                "start_time": "16:21:19",
+                "end_time": "18:55:32",
+                "rating": 3.24,
+                "share": 16.32
+            },
+            {
+                "rank": 6,
+                "name": "SEVDIGIM SENSIN",
+                "channel": "STAR TV",
+                "start_time": "21:00:22",
+                "end_time": "24:05:37",
+                "rating": 3.04,
+                "share": 9.81
+            },
+            {
+                "rank": 7,
+                "name": "GUNESIN DOGDUGU YER (OZET)",
+                "channel": "ATV",
+                "start_time": "19:59:27",
+                "end_time": "20:50:22",
+                "rating": 2.84,
+                "share": 8.99
+            },
+            {
+                "rank": 8,
+                "name": "HAYSIYET",
+                "channel": "KANAL D",
+                "start_time": "20:54:03",
+                "end_time": "24:07:03",
+                "rating": 2.43,
+                "share": 7.87
+            },
+            {
+                "rank": 9,
+                "name": "ATV ANA HABER",
+                "channel": "ATV",
+                "start_time": "18:59:50",
+                "end_time": "19:54:47",
+                "rating": 2.43,
+                "share": 8.8
+            },
+            {
+                "rank": 10,
+                "name": "SHOW ANA HABER",
+                "channel": "SHOW TV",
+                "start_time": "18:58:17",
+                "end_time": "19:59:56",
+                "rating": 2.39,
+                "share": 8.65
+            }
+        ],
+        "ABC1": [
+            {
+                "rank": 1,
+                "name": "MUGE ANLI ILE TATLI SERT",
+                "channel": "ATV",
+                "start_time": "09:59:54",
+                "end_time": "12:59:42",
+                "rating": 5.55,
+                "share": 39.01
+            },
+            {
+                "rank": 2,
+                "name": "ESRA EROL'DA",
+                "channel": "ATV",
+                "start_time": "16:21:19",
+                "end_time": "18:55:32",
+                "rating": 4.79,
+                "share": 21.23
+            },
+            {
+                "rank": 3,
+                "name": "GUNESIN DOGDUGU YER",
+                "channel": "ATV",
+                "start_time": "20:50:22",
+                "end_time": "24:17:54",
+                "rating": 4.79,
+                "share": 13.35
+            },
+            {
+                "rank": 4,
+                "name": "OZAN GUNDOGDU ILE NOW ANA HABER",
+                "channel": "NOW",
+                "start_time": "19:00:08",
+                "end_time": "20:01:10",
+                "rating": 4.77,
+                "share": 15.48
+            },
+            {
+                "rank": 5,
+                "name": "SEVDIGIM SENSIN",
+                "channel": "STAR TV",
+                "start_time": "21:00:22",
+                "end_time": "24:05:37",
+                "rating": 4.34,
+                "share": 12.24
+            },
+            {
+                "rank": 6,
+                "name": "ATV ANA HABER",
+                "channel": "ATV",
+                "start_time": "18:59:50",
+                "end_time": "19:54:47",
+                "rating": 4.18,
+                "share": 13.67
+            },
+            {
+                "rank": 7,
+                "name": "MASTERCHEF TURKIYE",
+                "channel": "TV8",
+                "start_time": "21:03:18",
+                "end_time": "24:30:39",
+                "rating": 3.87,
+                "share": 11.5
+            },
+            {
+                "rank": 8,
+                "name": "GUNESIN DOGDUGU YER (OZET)",
+                "channel": "ATV",
+                "start_time": "19:59:27",
+                "end_time": "20:50:22",
+                "rating": 3.37,
+                "share": 9.47
+            },
+            {
+                "rank": 9,
+                "name": "HAYSIYET",
+                "channel": "KANAL D",
+                "start_time": "20:54:03",
+                "end_time": "24:07:03",
+                "rating": 3.28,
+                "share": 9.29
+            },
+            {
+                "rank": 10,
+                "name": "SHOW ANA HABER",
+                "channel": "SHOW TV",
+                "start_time": "18:58:17",
+                "end_time": "19:59:56",
+                "rating": 2.75,
+                "share": 8.99
+            }
+        ]
+    }
+}
