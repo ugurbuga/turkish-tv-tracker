@@ -1,0 +1,282 @@
+{
+    "date": "2026-12-10",
+    "source": "Ratings",
+    "audiences": {
+        "TOTAL": [
+            {
+                "rank": 1,
+                "name": "BAYER LEVERKUSEN-BESIKTAS UEFA AVRUPA LIGI KARSILASMASI",
+                "channel": "TRT 1",
+                "start_time": "23:06:07",
+                "end_time": "25:21:12",
+                "rating": 8.58,
+                "share": 35.41
+            },
+            {
+                "rank": 2,
+                "name": "TRABZONSPOR-JABLONEC UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+                "channel": "TRT 1",
+                "start_time": "20:36:49",
+                "end_time": "22:46:31",
+                "rating": 8.28,
+                "share": 21.45
+            },
+            {
+                "rank": 3,
+                "name": "ESRA EROL'DA",
+                "channel": "ATV",
+                "start_time": "16:21:23",
+                "end_time": "18:51:04",
+                "rating": 6.6,
+                "share": 25.46
+            },
+            {
+                "rank": 4,
+                "name": "MUGE ANLI ILE TATLI SERT",
+                "channel": "ATV",
+                "start_time": "10:00:06",
+                "end_time": "12:59:54",
+                "rating": 5.66,
+                "share": 37.86
+            },
+            {
+                "rank": 5,
+                "name": "ATV ANA HABER",
+                "channel": "ATV",
+                "start_time": "19:00:05",
+                "end_time": "19:52:33",
+                "rating": 4.5,
+                "share": 13.73
+            },
+            {
+                "rank": 6,
+                "name": "UEFA AVRUPA KONFERANS LIGI MAC OZEL",
+                "channel": "TRT 1",
+                "start_time": "22:46:55",
+                "end_time": "22:57:42",
+                "rating": 4.49,
+                "share": 12.77
+            },
+            {
+                "rank": 7,
+                "name": "SEVDIGIM SENSIN",
+                "channel": "STAR TV",
+                "start_time": "21:00:13",
+                "end_time": "24:09:29",
+                "rating": 4.28,
+                "share": 11.78
+            },
+            {
+                "rank": 8,
+                "name": "OZAN GUNDOGDU ILE NOW ANA HABER",
+                "channel": "NOW",
+                "start_time": "19:00:07",
+                "end_time": "20:00:38",
+                "rating": 4.19,
+                "share": 12.7
+            },
+            {
+                "rank": 9,
+                "name": "GUNESIN DOGDUGU YER",
+                "channel": "ATV",
+                "start_time": "20:57:35",
+                "end_time": "24:17:09",
+                "rating": 4.11,
+                "share": 11.33
+            },
+            {
+                "rank": 10,
+                "name": "GUNESIN DOGDUGU YER (OZET)",
+                "channel": "ATV",
+                "start_time": "19:59:56",
+                "end_time": "20:57:35",
+                "rating": 3.09,
+                "share": 8.47
+            }
+        ],
+        "AB": [
+            {
+                "rank": 1,
+                "name": "BAYER LEVERKUSEN-BESIKTAS UEFA AVRUPA LIGI KARSILASMASI",
+                "channel": "TRT 1",
+                "start_time": "23:06:07",
+                "end_time": "25:21:12",
+                "rating": 9.87,
+                "share": 44.77
+            },
+            {
+                "rank": 2,
+                "name": "TRABZONSPOR-JABLONEC UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+                "channel": "TRT 1",
+                "start_time": "20:36:49",
+                "end_time": "22:46:31",
+                "rating": 9.35,
+                "share": 27.01
+            },
+            {
+                "rank": 3,
+                "name": "UEFA AVRUPA KONFERANS LIGI MAC OZEL",
+                "channel": "TRT 1",
+                "start_time": "22:46:55",
+                "end_time": "22:57:42",
+                "rating": 5.88,
+                "share": 19.31
+            },
+            {
+                "rank": 4,
+                "name": "MUGE ANLI ILE TATLI SERT",
+                "channel": "ATV",
+                "start_time": "10:00:06",
+                "end_time": "12:59:54",
+                "rating": 3.79,
+                "share": 34.52
+            },
+            {
+                "rank": 5,
+                "name": "ESRA EROL'DA",
+                "channel": "ATV",
+                "start_time": "16:21:23",
+                "end_time": "18:51:04",
+                "rating": 3.63,
+                "share": 18.55
+            },
+            {
+                "rank": 6,
+                "name": "OZAN GUNDOGDU ILE NOW ANA HABER",
+                "channel": "NOW",
+                "start_time": "19:00:07",
+                "end_time": "20:00:38",
+                "rating": 3.47,
+                "share": 13.0
+            },
+            {
+                "rank": 7,
+                "name": "ATV ANA HABER",
+                "channel": "ATV",
+                "start_time": "19:00:05",
+                "end_time": "19:52:33",
+                "rating": 3.02,
+                "share": 11.46
+            },
+            {
+                "rank": 8,
+                "name": "MASTERCHEF TURKIYE",
+                "channel": "TV8",
+                "start_time": "20:33:44",
+                "end_time": "23:23:27",
+                "rating": 3.0,
+                "share": 8.8
+            },
+            {
+                "rank": 9,
+                "name": "GUNESIN DOGDUGU YER",
+                "channel": "ATV",
+                "start_time": "20:57:35",
+                "end_time": "24:17:09",
+                "rating": 2.88,
+                "share": 8.9
+            },
+            {
+                "rank": 10,
+                "name": "GUNESIN DOGDUGU YER (OZET)",
+                "channel": "ATV",
+                "start_time": "19:59:56",
+                "end_time": "20:57:35",
+                "rating": 2.26,
+                "share": 7.16
+            }
+        ],
+        "ABC1": [
+            {
+                "rank": 1,
+                "name": "BAYER LEVERKUSEN-BESIKTAS UEFA AVRUPA LIGI KARSILASMASI",
+                "channel": "TRT 1",
+                "start_time": "23:06:07",
+                "end_time": "25:21:12",
+                "rating": 9.48,
+                "share": 38.2
+            },
+            {
+                "rank": 2,
+                "name": "TRABZONSPOR-JABLONEC UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+                "channel": "TRT 1",
+                "start_time": "20:36:49",
+                "end_time": "22:46:31",
+                "rating": 8.64,
+                "share": 22.87
+            },
+            {
+                "rank": 3,
+                "name": "UEFA AVRUPA KONFERANS LIGI MAC OZEL",
+                "channel": "TRT 1",
+                "start_time": "22:46:55",
+                "end_time": "22:57:42",
+                "rating": 5.4,
+                "share": 15.68
+            },
+            {
+                "rank": 4,
+                "name": "ESRA EROL'DA",
+                "channel": "ATV",
+                "start_time": "16:21:23",
+                "end_time": "18:51:04",
+                "rating": 5.23,
+                "share": 23.22
+            },
+            {
+                "rank": 5,
+                "name": "MUGE ANLI ILE TATLI SERT",
+                "channel": "ATV",
+                "start_time": "10:00:06",
+                "end_time": "12:59:54",
+                "rating": 5.0,
+                "share": 36.76
+            },
+            {
+                "rank": 6,
+                "name": "OZAN GUNDOGDU ILE NOW ANA HABER",
+                "channel": "NOW",
+                "start_time": "19:00:07",
+                "end_time": "20:00:38",
+                "rating": 3.93,
+                "share": 12.91
+            },
+            {
+                "rank": 7,
+                "name": "ATV ANA HABER",
+                "channel": "ATV",
+                "start_time": "19:00:05",
+                "end_time": "19:52:33",
+                "rating": 3.93,
+                "share": 13.0
+            },
+            {
+                "rank": 8,
+                "name": "GUNESIN DOGDUGU YER",
+                "channel": "ATV",
+                "start_time": "20:57:35",
+                "end_time": "24:17:09",
+                "rating": 3.45,
+                "share": 9.66
+            },
+            {
+                "rank": 9,
+                "name": "MASTERCHEF TURKIYE",
+                "channel": "TV8",
+                "start_time": "20:33:44",
+                "end_time": "23:23:27",
+                "rating": 3.38,
+                "share": 9.05
+            },
+            {
+                "rank": 10,
+                "name": "SEVDIGIM SENSIN",
+                "channel": "STAR TV",
+                "start_time": "21:00:13",
+                "end_time": "24:09:29",
+                "rating": 3.29,
+                "share": 9.22
+            }
+        ]
+    }
+}
