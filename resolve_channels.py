@@ -7,6 +7,8 @@ import urllib.request
 API_KEY = os.environ["YOUTUBE_API_KEY"]
 
 CHANNELS = [
+    ("Karakuyu", "@KarakuyuKANALD"),
+    ("Güneşli Günler", "@güneşligünlertrt"),
     ("Susuz Yaz", "@susuzyazdizi"),
     ("Anne Yarısı", "@AnneYarısıDizi"),
     ("Haysiyet", "@HaysiyetKANALD"),

@@ -95,6 +95,17 @@ def main():
     failed_channels = []
 
     for channel in channels:
+        if not (
+            channel.get("channelId")
+            and channel.get("uploadsPlaylistId")
+            and channel.get("videosPath")
+        ):
+            print(
+                f"ATLANDI: {channel['name']} - "
+                "YouTube kanal bilgileri henüz tanımlı değil."
+            )
+            continue
+
         channel["videosPath"] = (
             f"data/youtubevideos/{channel['channelId']}.json"
         )
