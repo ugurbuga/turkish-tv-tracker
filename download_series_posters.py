@@ -19,6 +19,8 @@ from urllib.request import Request, urlopen
 OUTPUT_DIR = Path("assets/series")
 
 POSTERS = {
+    "Karakuyu": ("karakuyu.jpg", "https://image.kanald.com.tr/i/kanald/100/1200x0/6adb58a9db6b70dfad8cb419.jpg"),
+    "Güneşli Günler": ("gunesli-gunler.jpg", "https://cdn-i.pr.trt.com.tr/trt1/gunesli-gunler-vertical-image-1440x2160_2_3-21769769-0-0-1439-2159.jpeg"),
     "Susuz Yaz": ("susuz-yaz.jpg", "https://image.kanald.com.tr/i/kanald/100/1200x0/6b0843b70c2f9f7cb94c6a5c.jpg"),
     "Anne Yarısı": ("anne-yarisi.jpg", "https://nezaman.be/uploads/series/r/r-2026-94001-anne-yarisi.jpg"),
     "Haysiyet": ("haysiyet.jpg", "https://static.birgun.net/resim/haber/2026/09/12/yeni-dizi-haysiyetin-reyting-orani-kac-oldu.jpg"),
