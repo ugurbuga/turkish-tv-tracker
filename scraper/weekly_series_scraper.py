@@ -94,6 +94,8 @@ def detect_status(text):
         return "Yeni Bölüm"
     if "OZETSIZ" in normalized:
         return "Özetsiz"
+    if "YENI DIZI" in normalized:
+        return "Yeni Dizi"
 
     return None
 
