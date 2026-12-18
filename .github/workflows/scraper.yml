@@ -30,9 +30,38 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
 
       - name: Commit and push changes
+        id: commit
         run: |
           git config user.name "ugurbuga"
           git config user.email "47065142+ugurbuga@users.noreply.github.com"
           git add data/weekly_calendar.json data/ratings/ data/rating_weekly/ data/tv_series.json data/series_images.json data/youtubevideos/ data/news/ data/news_scraper_state.json
-          git diff --cached --quiet || git commit -m "Update TV tracker data"
-          git push
+          if git diff --cached --quiet; then
+            echo "created=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Update TV tracker data"
+            git push
+            echo "created=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check Firebase credentials
+        if: steps.commit.outputs.created == 'true'
+        id: firebase
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT_JSON" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Set the FIREBASE_SERVICE_ACCOUNT_JSON repository secret to enable push notifications."
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install Firebase Admin SDK
+        if: steps.firebase.outputs.enabled == 'true'
+        run: pip install firebase-admin
+
+      - name: Notify about the scraper commit
+        if: steps.firebase.outputs.enabled == 'true'
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/send_push_notifications.py --mode both --commit HEAD
