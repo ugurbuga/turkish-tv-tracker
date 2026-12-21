@@ -86,10 +86,17 @@ def parse_ratings_report(html: str) -> list:
 
 
 def save_ratings_report(date: datetime, audiences: dict) -> Path:
+    report_date = date.strftime("%Y-%m-%d")
     result = {
-        "date": date.strftime("%Y-%m-%d"),
+        "date": report_date,
         "source": "Ratings",
-        "audiences": audiences
+        "audiences": {
+            audience: [
+                {**program, "date": report_date}
+                for program in programs
+            ]
+            for audience, programs in audiences.items()
+        }
     }
 
     output_dir = (
