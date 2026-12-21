@@ -10,7 +10,10 @@
                 "start_time": "21:01:35",
                 "end_time": "24:17:56",
                 "rating": 10.59,
-                "share": 28.93
+                "share": 28.93,
+                "previous_date": "2024-04-16",
+                "previous_rating": 10.44,
+                "rating_change": 0.15
             },
             {
                 "rank": 2,
@@ -19,7 +22,10 @@
                 "start_time": "20:00:17",
                 "end_time": "21:01:35",
                 "rating": 5.61,
-                "share": 16.61
+                "share": 16.61,
+                "previous_date": "2024-04-16",
+                "previous_rating": 5.54,
+                "rating_change": 0.07
             },
             {
                 "rank": 3,
@@ -28,7 +34,10 @@
                 "start_time": "20:18:06",
                 "end_time": "22:44:28",
                 "rating": 4.69,
-                "share": 12.57
+                "share": 12.57,
+                "previous_date": null,
+                "previous_rating": null,
+                "rating_change": null
             },
             {
                 "rank": 4,
@@ -37,7 +46,10 @@
                 "start_time": "20:52:41",
                 "end_time": "24:23:34",
                 "rating": 4.61,
-                "share": 13.16
+                "share": 13.16,
+                "previous_date": "2024-04-22",
+                "previous_rating": 5.01,
+                "rating_change": -0.4
             },
             {
                 "rank": 5,
@@ -46,7 +58,10 @@
                 "start_time": "10:00:13",
                 "end_time": "12:59:51",
                 "rating": 4.07,
-                "share": 30.76
+                "share": 30.76,
+                "previous_date": "2024-04-22",
+                "previous_rating": 3.66,
+                "rating_change": 0.41
             },
             {
                 "rank": 6,
@@ -55,7 +70,10 @@
                 "start_time": "20:56:47",
                 "end_time": "24:19:47",
                 "rating": 3.85,
-                "share": 10.51
+                "share": 10.51,
+                "previous_date": "2024-04-16",
+                "previous_rating": 3.23,
+                "rating_change": 0.62
             },
             {
                 "rank": 7,
@@ -64,7 +82,10 @@
                 "start_time": "20:51:14",
                 "end_time": "24:19:06",
                 "rating": 3.24,
-                "share": 8.93
+                "share": 8.93,
+                "previous_date": "2024-04-16",
+                "previous_rating": 3.22,
+                "rating_change": 0.02
             },
             {
                 "rank": 8,
@@ -73,7 +94,10 @@
                 "start_time": "19:00:03",
                 "end_time": "19:59:56",
                 "rating": 3.08,
-                "share": 12.31
+                "share": 12.31,
+                "previous_date": "2024-04-22",
+                "previous_rating": 3.48,
+                "rating_change": -0.4
             },
             {
                 "rank": 9,
@@ -82,7 +106,10 @@
                 "start_time": "16:20:51",
                 "end_time": "18:44:10",
                 "rating": 2.84,
-                "share": 17.05
+                "share": 17.05,
+                "previous_date": "2024-04-22",
+                "previous_rating": 3.08,
+                "rating_change": -0.24
             },
             {
                 "rank": 10,
@@ -91,7 +118,10 @@
                 "start_time": "18:57:59",
                 "end_time": "20:00:06",
                 "rating": 2.57,
-                "share": 10.32
+                "share": 10.32,
+                "previous_date": "2024-04-22",
+                "previous_rating": 2.54,
+                "rating_change": 0.03
             }
         ],
         "AB": [
@@ -102,7 +132,10 @@
                 "start_time": "21:01:35",
                 "end_time": "24:17:56",
                 "rating": 14.1,
-                "share": 39.18
+                "share": 39.18,
+                "previous_date": "2024-04-16",
+                "previous_rating": 13.15,
+                "rating_change": 0.95
             },
             {
                 "rank": 2,
@@ -111,7 +144,10 @@
                 "start_time": "20:00:17",
                 "end_time": "21:01:35",
                 "rating": 5.88,
-                "share": 20.22
+                "share": 20.22,
+                "previous_date": "2024-04-16",
+                "previous_rating": 6.44,
+                "rating_change": -0.56
             },
             {
                 "rank": 3,
@@ -120,7 +156,10 @@
                 "start_time": "20:18:06",
                 "end_time": "22:44:28",
                 "rating": 5.36,
-                "share": 15.34
+                "share": 15.34,
+                "previous_date": null,
+                "previous_rating": null,
+                "rating_change": null
             },
             {
                 "rank": 4,
@@ -129,7 +168,10 @@
                 "start_time": "20:56:47",
                 "end_time": "24:19:47",
                 "rating": 4.17,
-                "share": 11.61
+                "share": 11.61,
+                "previous_date": "2024-04-16",
+                "previous_rating": 4.44,
+                "rating_change": -0.27
             },
             {
                 "rank": 5,
@@ -138,7 +180,10 @@
                 "start_time": "10:00:13",
                 "end_time": "12:59:51",
                 "rating": 3.14,
-                "share": 25.35
+                "share": 25.35,
+                "previous_date": "2024-04-22",
+                "previous_rating": 2.74,
+                "rating_change": 0.4
             },
             {
                 "rank": 6,
@@ -147,7 +192,10 @@
                 "start_time": "20:52:41",
                 "end_time": "24:23:34",
                 "rating": 2.94,
-                "share": 8.62
+                "share": 8.62,
+                "previous_date": "2024-04-22",
+                "previous_rating": 4.19,
+                "rating_change": -1.25
             },
             {
                 "rank": 7,
@@ -156,7 +204,10 @@
                 "start_time": "19:00:03",
                 "end_time": "19:59:56",
                 "rating": 2.61,
-                "share": 13.37
+                "share": 13.37,
+                "previous_date": "2024-04-22",
+                "previous_rating": 3.38,
+                "rating_change": -0.77
             },
             {
                 "rank": 8,
@@ -165,7 +216,10 @@
                 "start_time": "19:00:03",
                 "end_time": "19:45:12",
                 "rating": 1.99,
-                "share": 10.23
+                "share": 10.23,
+                "previous_date": "2024-04-22",
+                "previous_rating": 1.66,
+                "rating_change": 0.33
             },
             {
                 "rank": 9,
@@ -174,7 +228,10 @@
                 "start_time": "19:45:32",
                 "end_time": "20:07:10",
                 "rating": 1.92,
-                "share": 8.05
+                "share": 8.05,
+                "previous_date": null,
+                "previous_rating": null,
+                "rating_change": null
             },
             {
                 "rank": 10,
@@ -183,7 +240,10 @@
                 "start_time": "19:59:38",
                 "end_time": "20:56:47",
                 "rating": 1.72,
-                "share": 5.97
+                "share": 5.97,
+                "previous_date": "2024-04-16",
+                "previous_rating": 1.83,
+                "rating_change": -0.11
             }
         ],
         "ABC1": [
@@ -194,7 +254,10 @@
                 "start_time": "21:01:35",
                 "end_time": "24:17:56",
                 "rating": 13.89,
-                "share": 34.71
+                "share": 34.71,
+                "previous_date": "2024-04-16",
+                "previous_rating": 13.92,
+                "rating_change": -0.03
             },
             {
                 "rank": 2,
@@ -203,7 +266,10 @@
                 "start_time": "20:00:17",
                 "end_time": "21:01:35",
                 "rating": 6.74,
-                "share": 19.67
+                "share": 19.67,
+                "previous_date": "2024-04-16",
+                "previous_rating": 6.72,
+                "rating_change": 0.02
             },
             {
                 "rank": 3,
@@ -212,7 +278,10 @@
                 "start_time": "20:18:06",
                 "end_time": "22:44:28",
                 "rating": 5.57,
-                "share": 14.1
+                "share": 14.1,
+                "previous_date": null,
+                "previous_rating": null,
+                "rating_change": null
             },
             {
                 "rank": 4,
@@ -221,7 +290,10 @@
                 "start_time": "10:00:13",
                 "end_time": "12:59:51",
                 "rating": 4.6,
-                "share": 33.36
+                "share": 33.36,
+                "previous_date": "2024-04-22",
+                "previous_rating": 3.81,
+                "rating_change": 0.79
             },
             {
                 "rank": 5,
@@ -230,7 +302,10 @@
                 "start_time": "20:56:47",
                 "end_time": "24:19:47",
                 "rating": 4.32,
-                "share": 10.8
+                "share": 10.8,
+                "previous_date": "2024-04-16",
+                "previous_rating": 3.76,
+                "rating_change": 0.56
             },
             {
                 "rank": 6,
@@ -239,7 +314,10 @@
                 "start_time": "20:52:41",
                 "end_time": "24:23:34",
                 "rating": 4.08,
-                "share": 10.7
+                "share": 10.7,
+                "previous_date": "2024-04-22",
+                "previous_rating": 5.25,
+                "rating_change": -1.17
             },
             {
                 "rank": 7,
@@ -248,7 +326,10 @@
                 "start_time": "19:00:03",
                 "end_time": "19:59:56",
                 "rating": 3.25,
-                "share": 13.85
+                "share": 13.85,
+                "previous_date": "2024-04-22",
+                "previous_rating": 3.66,
+                "rating_change": -0.41
             },
             {
                 "rank": 8,
@@ -257,7 +338,10 @@
                 "start_time": "20:51:14",
                 "end_time": "24:19:06",
                 "rating": 2.55,
-                "share": 6.44
+                "share": 6.44,
+                "previous_date": "2024-04-16",
+                "previous_rating": 2.69,
+                "rating_change": -0.14
             },
             {
                 "rank": 9,
@@ -266,7 +350,10 @@
                 "start_time": "16:20:51",
                 "end_time": "18:44:10",
                 "rating": 2.4,
-                "share": 16.68
+                "share": 16.68,
+                "previous_date": "2024-04-22",
+                "previous_rating": 2.32,
+                "rating_change": 0.08
             },
             {
                 "rank": 10,
@@ -275,7 +362,10 @@
                 "start_time": "19:00:03",
                 "end_time": "19:45:12",
                 "rating": 2.19,
-                "share": 9.37
+                "share": 9.37,
+                "previous_date": "2024-04-17",
+                "previous_rating": 2.51,
+                "rating_change": -0.32
             }
         ]
     }
