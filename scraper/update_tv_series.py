@@ -50,6 +50,8 @@ BASE_FIELDS = [
     "videosPath",
     "posterPath",
     "landscapePath",
+    "landscapeSource",
+    "landscapeCropApplied",
 ]
 
 METADATA_FIELDS = [

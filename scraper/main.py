@@ -3,6 +3,7 @@ from update_ratings import main as update_ratings
 from rating_weekly import main as update_weekly_ratings
 from rating_changes import main as update_rating_changes
 from update_tv_series import main as update_tv_series
+from update_landscape_images import main as update_landscape_images
 from update_youtube_videos import main as update_youtube_videos
 from news_scraper import main as update_news
 
@@ -55,6 +56,13 @@ def main():
         update_youtube_videos()
     except Exception as error:
         print(f"YouTube videoları güncellenemedi: {error}")
+
+    print("\n========== LANDSCAPE IMAGES ==========")
+
+    try:
+        update_landscape_images()
+    except Exception as error:
+        print(f"Landscape görselleri güncellenemedi: {error}")
 
     print("\n========== ALL TASKS COMPLETED ==========")
 
