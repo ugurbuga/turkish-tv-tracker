@@ -1,0 +1,49 @@
+name: Daily Series Notification
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Firebase credentials
+        id: firebase
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT_JSON" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Set the FIREBASE_SERVICE_ACCOUNT_JSON repository secret to enable push notifications."
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install scraper dependencies
+        if: steps.firebase.outputs.enabled == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Refresh weekly calendar
+        if: steps.firebase.outputs.enabled == 'true'
+        run: python scraper/weekly_series_scraper.py
+
+      - name: Install Firebase Admin SDK
+        if: steps.firebase.outputs.enabled == 'true'
+        run: pip install firebase-admin
+
+      - name: Notify about today's series
+        if: steps.firebase.outputs.enabled == 'true'
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/send_push_notifications.py --mode daily-series

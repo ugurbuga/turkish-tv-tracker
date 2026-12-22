@@ -41,9 +41,3 @@ jobs:
         env:
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/send_push_notifications.py --mode ratings --event "$GITHUB_EVENT_PATH"
-
-      - name: Send temporary notification for every commit
-        if: steps.firebase.outputs.enabled == 'true'
-        env:
-          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
-        run: python scripts/send_push_notifications.py --mode every-commit --event "$GITHUB_EVENT_PATH"

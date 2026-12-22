@@ -49,6 +49,7 @@ BASE_FIELDS = [
     "uploadsPlaylistId",
     "videosPath",
     "posterPath",
+    "landscapePath",
 ]
 
 METADATA_FIELDS = [

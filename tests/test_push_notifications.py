@@ -1,6 +1,10 @@
 import unittest
+from datetime import date
 
-from scripts.send_push_notifications import notifications_for_commits
+from scripts.send_push_notifications import (
+    daily_series_notification,
+    notifications_for_commits,
+)
 
 
 class PushNotificationTests(unittest.TestCase):
@@ -16,41 +20,80 @@ class PushNotificationTests(unittest.TestCase):
         ]
 
         self.assertEqual(
-            notifications_for_commits(commits, "ratings"),
+            notifications_for_commits(commits),
             [
-                (
-                    "Yeni günlük reytingler",
-                    "Yeni günlük reyting verileri yayınlandı.",
-                ),
-                (
-                    "Yeni haftalık reytingler",
-                    "Yeni haftalık reyting verileri yayınlandı.",
-                ),
+                {
+                    "title": "Yeni günlük reytingler",
+                    "body": "Yeni günlük reyting verileri yayınlandı.",
+                    "data": {"daily_rating": "true"},
+                },
+                {
+                    "title": "Yeni haftalık reytingler",
+                    "body": "Yeni haftalık reyting verileri yayınlandı.",
+                    "data": {"weekly_rating": "true"},
+                },
             ],
         )
 
-    def test_commit_notifications_are_separate_and_rating_modifications_are_ignored(self):
+    def test_rating_modifications_and_other_files_do_not_notify(self):
         commits = [
             {"added": [], "modified": ["data/ratings/2026-12-17.json"]},
             {"added": ["data/news/2026-12-17.json"]},
         ]
 
         self.assertEqual(
-            notifications_for_commits(commits, "ratings"),
+            notifications_for_commits(commits),
             [],
         )
+
+    def test_daily_notification_lists_only_todays_series_with_routing_data(self):
+        notification = daily_series_notification(
+            {
+                "series": [
+                    {
+                        "date": "2026-12-22",
+                        "name": "Dizi A",
+                        "channel": "Kanal A",
+                        "status": "Yeni Bölüm",
+                    },
+                    {
+                        "date": "2026-12-23",
+                        "name": "Dizi B",
+                        "channel": "Kanal B",
+                        "status": "Final",
+                    },
+                    {
+                        "date": "2026-12-22",
+                        "name": "Dizi C",
+                        "channel": "Kanal C",
+                        "status": None,
+                    },
+                ]
+            },
+            date(2026, 12, 22),
+        )
+
         self.assertEqual(
-            notifications_for_commits(commits, "every-commit"),
-            [
-                (
-                    "Turkish TV Tracker güncellendi",
-                    "Uygulama verilerinde yeni bir güncelleme var.",
+            notification,
+            {
+                "title": "Bugünün Dizi Takvimi",
+                "body": (
+                    "Dizi A | Kanal A | Yeni Bölüm\n"
+                    "Dizi C | Kanal C | Durum belirtilmedi"
                 ),
-                (
-                    "Turkish TV Tracker güncellendi",
-                    "Uygulama verilerinde yeni bir güncelleme var.",
-                ),
-            ],
+                "data": {
+                    "daily_series": "true",
+                    "date": "2026-12-22",
+                },
+            },
+        )
+
+    def test_daily_notification_is_omitted_when_calendar_has_no_shows_today(self):
+        self.assertIsNone(
+            daily_series_notification(
+                {"series": []},
+                date(2026, 12, 22),
+            )
         )
 
 
