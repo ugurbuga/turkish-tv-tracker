@@ -52,21 +52,31 @@ class PushNotificationTests(unittest.TestCase):
                 "series": [
                     {
                         "date": "2026-12-22",
+                        "time": "20:00",
                         "name": "Dizi A",
                         "channel": "Kanal A",
                         "status": "Yeni Bölüm",
                     },
                     {
                         "date": "2026-12-23",
+                        "time": "20:00",
                         "name": "Dizi B",
                         "channel": "Kanal B",
                         "status": "Final",
                     },
                     {
                         "date": "2026-12-22",
+                        "time": "20:00",
                         "name": "Dizi C",
                         "channel": "Kanal C",
                         "status": None,
+                    },
+                    {
+                        "date": "2026-12-22",
+                        "time": "17:30",
+                        "name": "Dizi D",
+                        "channel": "Kanal D",
+                        "status": "Yeni Bölüm",
                     },
                 ]
             },
@@ -83,6 +93,7 @@ class PushNotificationTests(unittest.TestCase):
                 ),
                 "data": {
                     "daily_series": "true",
+                    "weekly_calendar": "true",
                     "date": "2026-12-22",
                 },
             },
@@ -92,6 +103,24 @@ class PushNotificationTests(unittest.TestCase):
         self.assertIsNone(
             daily_series_notification(
                 {"series": []},
+                date(2026, 12, 22),
+            )
+        )
+
+    def test_daily_notification_is_omitted_when_today_has_no_shows_at_2000(self):
+        self.assertIsNone(
+            daily_series_notification(
+                {
+                    "series": [
+                        {
+                            "date": "2026-12-22",
+                            "time": "17:30",
+                            "name": "Dizi",
+                            "channel": "Kanal",
+                            "status": "Yeni Bölüm",
+                        }
+                    ]
+                },
                 date(2026, 12, 22),
             )
         )

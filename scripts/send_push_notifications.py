@@ -61,6 +61,8 @@ def daily_series_notification(calendar, today: date):
             raise ValueError("weekly_calendar.json contains an invalid series entry.")
         if item.get("date") != today.isoformat():
             continue
+        if item.get("time") != "20:00":
+            continue
 
         name = item.get("name")
         channel = item.get("channel")
@@ -91,6 +93,7 @@ def daily_series_notification(calendar, today: date):
         "body": "\n".join(todays_series),
         "data": {
             "daily_series": "true",
+            "weekly_calendar": "true",
             "date": today.isoformat(),
         },
     }

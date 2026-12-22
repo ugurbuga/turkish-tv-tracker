@@ -10,7 +10,7 @@ The Android app subscribes to the Firebase Cloud Messaging topic `all_users` aft
 
 Do not commit the service-account key or put it in the Android app. The Android app's `google-services.json` is separate and is used only for client-side Firebase configuration.
 
-The `Firebase Push Notifications` workflow only notifies about newly added rating JSON files; ordinary commits do not generate notifications. The manually run scraper workflow sends rating notifications for rating files it adds, because commits made with the default GitHub Actions token do not trigger another push workflow. The `Daily Series Notification` workflow has no GitHub schedule; an external cron service can dispatch it and it lists today's series one per line with its channel and status.
+The `Firebase Push Notifications` workflow only notifies about newly added rating JSON files; ordinary commits do not generate notifications. The manually run scraper workflow sends rating notifications for rating files it adds, because commits made with the default GitHub Actions token do not trigger another push workflow. The `Daily Series Notification` workflow has no GitHub schedule; an external cron service can dispatch it. It lists only today's series scheduled for 20:00, one per line with its channel and status, and sends no notification if there are none.
 
 ## Triggering the daily schedule from cron-job.org
 
@@ -32,7 +32,7 @@ FCM data messages identify the destination using these string keys:
 
 - `daily_rating: "true"` — open the daily ratings screen.
 - `weekly_rating: "true"` — open the weekly ratings screen.
-- `daily_series: "true"` and `date: "YYYY-MM-DD"` — open the schedule for that date.
+- `weekly_calendar: "true"` and `date: "YYYY-MM-DD"` — open the schedule for that date. `daily_series: "true"` is also included for compatibility.
 
 The Android app's FCM handler maps these data keys to the corresponding ratings or schedule screen.
 
