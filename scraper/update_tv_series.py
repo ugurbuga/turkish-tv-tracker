@@ -94,6 +94,13 @@ def read_json(path, default):
         return json.load(file)
 
 
+def merge_available_metadata(target, metadata):
+    for key, value in metadata.items():
+        if value is None or value == []:
+            continue
+        target[key] = value
+
+
 def write_json_if_changed(path, data):
     serialized = json.dumps(
         data,
@@ -464,7 +471,7 @@ def main():
                     session, source_item
                 )
 
-                cleaned.update(detail)
+                merge_available_metadata(cleaned, detail)
 
                 print(f"[1001DIZI] OK: {name}")
 

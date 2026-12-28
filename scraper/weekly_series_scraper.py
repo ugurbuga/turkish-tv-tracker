@@ -1,13 +1,13 @@
 import json
 import re
 import unicodedata
-from datetime import datetime
+from datetime import date, datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from crypto_utils import xor_encrypt, xor_decrypt
 
 import requests
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 
 ENCRYPTED_URL = "HAEGGxpJRwJFRh1FFggZAkscSEYfXxsfFBwKBR8JXw=="
 
@@ -74,6 +74,16 @@ MONTHS = {
     "Aralık": 12
 }
 
+WEEKDAYS = {
+    "PAZARTESI": 0,
+    "SALI": 1,
+    "CARSAMBA": 2,
+    "PERSEMBE": 3,
+    "CUMA": 4,
+    "CUMARTESI": 5,
+    "PAZAR": 6,
+}
+
 
 def normalize_text(value):
     if value is None:
@@ -96,6 +106,8 @@ def detect_status(text):
         return "Özetsiz"
     if "YENI DIZI" in normalized:
         return "Yeni Dizi"
+    if "BELIRSIZ" in normalized:
+        return "Belirsiz"
 
     return None
 
@@ -125,7 +137,7 @@ def fetch_page():
     return BeautifulSoup(response.text, "html.parser")
 
 
-def parse_date(text):
+def parse_date(text, today=None):
     match = re.search(
         r"(\d{1,2})\s+(\w+)\s+(\w+)",
         text
@@ -136,22 +148,67 @@ def parse_date(text):
 
     day, month, weekday = match.groups()
 
-    year = datetime.now(
+    today = today or datetime.now(
         ZoneInfo("Europe/Istanbul")
-    ).year
+    ).date()
+    month_number = MONTHS[month]
+    parsed_date = date(today.year, month_number, int(day))
+    expected_weekday = WEEKDAYS.get(normalize_text(weekday))
 
-    return {
-        "date": datetime(
-            year,
-            MONTHS[month],
-            int(day)
-        ).date().isoformat(),
-        "day": weekday
-    }
+    if (
+        expected_weekday is not None
+        and parsed_date.weekday() != expected_weekday
+    ):
+        matching_dates = []
+        for year in (today.year - 1, today.year + 1):
+            try:
+                candidate = date(year, month_number, int(day))
+            except ValueError:
+                continue
+
+            if (
+                candidate.weekday() == expected_weekday
+                and abs((candidate - today).days) <= 7
+            ):
+                matching_dates.append(candidate)
+
+        if matching_dates:
+            parsed_date = min(
+                matching_dates,
+                key=lambda candidate: abs((candidate - today).days)
+            )
+
+    return {"date": parsed_date.isoformat(), "day": weekday}
+
+
+def extract_channel_cells(row):
+    channel_cells = {}
+
+    for comment in row.find_all(
+        string=lambda value: isinstance(value, Comment)
+    ):
+        comment_text = normalize_text(str(comment).strip())
+        channel = next(
+            (
+                candidate
+                for candidate in CHANNELS
+                if comment_text.startswith(normalize_text(candidate))
+            ),
+            None
+        )
+
+        if channel:
+            channel_cells[channel] = comment.find_next("td")
+
+    return channel_cells
 
 
 def extract_series_blocks(cell):
-    html = str(cell)
+    html = "".join(
+        str(child)
+        for child in cell.contents
+        if getattr(child, "name", None) != "td"
+    )
     blocks = [html]
 
     if "---" in html:
@@ -253,7 +310,7 @@ def scrape():
     for row in rows:
         cells = row.find_all("td", recursive=False)
 
-        if len(cells) != 8:
+        if not cells:
             continue
 
         date_info = parse_date(
@@ -263,9 +320,17 @@ def scrape():
         if not date_info:
             continue
 
-        for index, channel in enumerate(CHANNELS):
+        channel_cells = extract_channel_cells(row)
+        if not channel_cells and len(cells) == len(CHANNELS) + 1:
+            channel_cells = dict(zip(CHANNELS, cells[1:]))
+
+        for channel in CHANNELS:
+            cell = channel_cells.get(channel)
+            if cell is None:
+                continue
+
             for item in parse_series(
-                cells[index + 1],
+                cell,
                 channel,
                 date_info
             ):
